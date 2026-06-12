@@ -1,0 +1,64 @@
+{
+  "_comment": "Настройки пользователя. Редактируйте под себя.",
+
+  "profile": {
+    "name": "Пользователь",
+    "timezone": "Europe/Moscow",
+    "chronotype": "intermediate",
+    "week_start": "monday"
+  },
+
+  "energy_peaks": [
+    {"start": "08:00", "end": "12:00", "level": "high",   "label": "Утренний пик — deep work"},
+    {"start": "12:00", "end": "13:00", "level": "low",    "label": "Обед — не планировать"},
+    {"start": "13:00", "end": "15:00", "level": "medium", "label": "После обеда — встречи/рутина"},
+    {"start": "15:00", "end": "17:00", "level": "medium", "label": "Восстановление — shallow work"},
+    {"start": "17:00", "end": "21:00", "level": "none",   "label": "Семья — защищено"}
+  ],
+
+  "blocked_times": [
+    {"day": "everyday", "start": "12:00", "end": "13:00", "reason": "Обед"},
+    {"day": "friday",   "start": "16:30", "end": "17:00", "reason": "Еженедельный обзор"}
+  ],
+
+  "family_slots": [
+    {"day": "everyday", "start": "17:00", "end": "21:00", "label": "Семейное время"},
+    {"day": "saturday", "start": "00:00", "end": "23:59", "label": "Выходной"},
+    {"day": "sunday",   "start": "00:00", "end": "23:59", "label": "Выходной"}
+  ],
+
+  "focus_blocks": {
+    "min_duration_minutes": 90,
+    "max_per_day": 2,
+    "buffer_after_minutes": 15,
+    "preferred_start": "08:00"
+  },
+
+  "meeting_preferences": {
+    "allowed_days": ["tuesday", "thursday"],
+    "allowed_start": "10:00",
+    "allowed_end": "16:00",
+    "max_per_day": 3
+  },
+
+  "work_hours": {
+    "start": "08:00",
+    "end": "17:00",
+    "days": ["monday", "tuesday", "wednesday", "thursday", "friday"]
+  },
+
+  "planning": {
+    "max_daily_load_pct": 80,
+    "buffer_between_tasks_minutes": 10,
+    "weekly_review_day": "friday",
+    "weekly_review_time": "16:30",
+    "ask_clarifications": true,
+    "auto_schedule": false
+  },
+
+  "notifications": {
+    "deep_work_reminder_minutes": [30, 5],
+    "meeting_reminder_minutes": [15, 2],
+    "daily_plan_time": "07:45"
+  }
+}

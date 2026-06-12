@@ -1,0 +1,20 @@
+# secrets & tokens
+.env
+credentials.json
+.google_token.json
+
+# personal data
+weekly_plan_2026_05_11.html
+user_data/
+logs/
+telegram_bridge/events.log
+telegram_bridge/state.json
+telegram_bridge/.inject.fifo
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# local tooling
+.claude/
